@@ -1,5 +1,4 @@
 import os
-from tkinter import E
 from ultralytics import YOLO
 import yaml, requests
 
